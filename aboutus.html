@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | S.D.V.N. School</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            primary: '#1e3a8a', secondary: '#f59e0b',
+                            dark: '#111827', light: '#f9fafb',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .sidebar-scroll::-webkit-scrollbar { width: 5px; }
+        .sidebar-scroll::-webkit-scrollbar-track { background: #1e3a8a; }
+        .sidebar-scroll::-webkit-scrollbar-thumb { background: #f59e0b; border-radius: 20px; }
+        
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-up.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Staggered animation for cards */
+        .fade-in-up.is-visible .stagger-card {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .stagger-card {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+  <aside id="sidebar"
+        class="bg-brand-primary text-white h-screen fixed top-0 left-0 w-80 lg:w-80 transform -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out z-50 overflow-y-auto sidebar-scroll">
+        <!-- Updated Sidebar Navigation -->
+        <div class="p-6 text-center border-b border-blue-700">
+            <!-- School Logo and Name -->
+            <img src="logo.jpg" alt="School Logo" class="h-40 w-40 rounded-full mx-auto mb-4 border-4 border-blue-500">
+            <h1 class="text-xl font-bold tracking-wider">S.D.V.N. SCHOOL</h1>
+            <p class="text-xs text-blue-300 mt-1">Affiliated to CBSE (No. 530660)</p>
+        </div>
+
+        <nav class="py-6 px-4">
+            <!-- Accordion Navigation Menu with All Items -->
+            <ul class="space-y-2">
+                <li><a href="index.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-home w-6"></i><span>HOME</span></a></li>
+
+                <!-- Accordion Item: About -->
+                <li class="accordion-item">
+                    <button
+                        class="accordion-toggle flex items-center justify-between w-full p-3 rounded-lg hover:bg-blue-700 transition-colors">
+                        <div class="flex items-center"><i class="fas fa-info-circle w-6"></i><span>About</span></div>
+                        <i class="fas fa-chevron-down transform transition-transform"></i>
+                    </button>
+                    <ul class="accordion-content hidden pl-8 pt-2 space-y-2 text-sm">
+                        <li><a href="aboutus.html" class="block py-1 text-blue-200 hover:text-white">About SDVN</a></li>
+                        <li><a href="about_affilation.html" class="block py-1 text-blue-200 hover:text-white">About Affiliation</a>
+                        </li>
+
+                        <li><a href="aboutsociety.html" class="block py-1 text-blue-200 hover:text-white">About
+                                Society</a></li>
+                        <li><a href="about_chairman.html" class="block py-1 text-blue-200 hover:text-white">Chairman’s
+                                Desk</a></li>
+                        <li><a href="about_principal.html" class="block py-1 text-blue-200 hover:text-white">Principal’s
+                                Desk</a></li>
+                        <li><a href="mission.html" class="block py-1 text-blue-200 hover:text-white">Our Mission</a>
+                        </li>
+                        <li><a href="carrer.html" class="block py-1 text-blue-200 hover:text-white">Carrer</a></li>
+
+                    </ul>
+                </li>
+
+                <!-- Accordion Item: Admission -->
+                <li class="accordion-item">
+                    <button
+                        class="accordion-toggle flex items-center justify-between w-full p-3 rounded-lg hover:bg-blue-700 transition-colors">
+                        <div class="flex items-center"><i class="fas fa-user-plus w-6"></i><span>Admission</span></div>
+                        <i class="fas fa-chevron-down transform transition-transform"></i>
+                    </button>
+                    <ul class="accordion-content hidden pl-8 pt-2 space-y-2 text-sm">
+                        <li><a href="admission.html" class="block py-1 text-blue-200 hover:text-white">Admission Process</a></li>
+                        <li><a href="fees.html" class="block py-1 text-blue-200 hover:text-white">Fee Structure</a></li>
+                        <li><a href="transport.html" class="block py-1 text-blue-200 hover:text-white">Transport Routes</a></li>
+                    </ul>
+                </li>
+
+                <!-- Accordion Item: Mandatory Disclosure -->
+                <li><a href="mandatory.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-chalkboard-teacher w-6"></i><span>Mandatory Disclosure</span></a></li>
+
+                <li><a href="faculty.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-chalkboard-teacher w-6"></i><span>Faculty</span></a></li>
+                <li><a href="infrastructure.html"
+                        class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-building w-6"></i><span>Infrastructure</span></a></li>
+                <li><a href="latest.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-bullhorn w-6"></i><span>Latest Updates</span></a></li>
+
+
+                <li><a href="result.html"
+                        class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-id-card w-6"></i><span>Results</span></a></li>
+                <li><a href="slc.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-id-card w-6"></i><span>SLC 2023-24</span></a></li>
+                <li><a href="gallery.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-images w-6"></i><span>Gallery</span></a></li>
+
+                <!-- Accordion Item: Downloads -->
+                <li class="accordion-item">
+                    <button
+                        class="accordion-toggle flex items-center justify-between w-full p-3 rounded-lg hover:bg-blue-700 transition-colors">
+                        <div class="flex items-center"><i class="fas fa-download w-6"></i><span>Downloads</span></div>
+                        <i class="fas fa-chevron-down transform transition-transform"></i>
+                    </button>
+                    <ul class="accordion-content hidden pl-8 pt-2 space-y-2 text-sm">
+                        <li><a href="homework.html" class="block py-1 text-blue-200 hover:text-white">Homework</a></li>
+                        <li><a href="#" class="block py-1 text-blue-200 hover:text-white">Syllabus</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="contact.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-phone-alt w-6"></i><span>Contact</span></a></li>
+                <li><a href="current_event.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-star w-6"></i><span>Current Event</span></a></li>
+            </ul>
+        </nav>
+
+        <!-- Call to Action Buttons -->
+        <div class="p-6 border-t border-blue-700 space-y-3">
+            <h3 class="text-sm font-semibold text-blue-300 uppercase">Quick Actions</h3>
+            <a href="#" id="bank-details-btn"
+                class="block text-center w-full bg-green-200 text-gray-800 font-bold py-2.5 px-4 rounded-lg hover:bg-white transition-all transform hover:scale-105">
+                Bank Details</a>
+            <a href="registration.html"
+                class="block text-center w-full bg-brand-secondary text-brand-dark font-bold py-2.5 px-4 rounded-lg hover:bg-amber-300 transition-all transform hover:scale-105">Online
+                Admission 24-25</a>
+            <a href="fees.html"
+                class="block text-center w-full bg-blue-500 text-white font-bold py-2.5 px-4 rounded-lg hover:bg-blue-400 transition-all transform hover:scale-105">Fee
+                Structure</a>
+        </div>
+    </aside>
+
+    <!-- Bank Details Modal -->
+    <div id="bank-modal" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center p-4 z-[60] hidden">
+        <div class="bg-white rounded-lg w-full max-w-2xl flex flex-col shadow-2xl relative">
+            <header class="flex items-center justify-between p-4 border-b">
+                <h3 class="text-lg font-bold text-brand-primary flex items-center"><i class="fas fa-university mr-3 text-brand-secondary"></i>Bank Details for Fee Submission</h3>
+                <button id="close-bank-modal" class="text-2xl text-gray-500 hover:text-red-500">&times;</button>
+            </header>
+            <div class="p-6 space-y-6">
+                 <!-- Bank 1 -->
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h4 class="font-bold text-lg mb-2 text-brand-primary">Canara Bank, Punhana</h4>
+                    <p><span class="font-semibold text-gray-600">Account Name:</span> Savitari Devi Vidya Niketan</p>
+                    <p><span class="font-semibold text-gray-600">Account No:</span> 82252070001840</p>
+                    <p><span class="font-semibold text-gray-600">IFSC Code:</span> CNRB0018225</p>
+                </div>
+                <!-- Bank 2 -->
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h4 class="font-bold text-lg mb-2 text-brand-primary">Union Bank of India, Palwal</h4>
+                    <p><span class="font-semibold text-gray-600">Account Name:</span> Savitari Devi Vidya Niketan</p>
+                    <p><span class="font-semibold text-gray-600">Account No:</span> 615901010050130</p>
+                    <p><span class="font-semibold text-gray-600">IFSC Code:</span> UBIN0561509</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden lg:hidden"></div>
+
+    <div class="lg:ml-80 transition-all duration-300 ease-in-out flex flex-col min-h-screen">
+        <header class="lg:hidden bg-white shadow-md p-4 flex justify-between items-center sticky top-0 z-30">
+            <h2 class="font-bold text-brand-primary">S.D.V.N. SCHOOL</h2>
+            <button id="open-sidebar" class="text-brand-primary text-2xl"><i class="fas fa-bars"></i></button>
+        </header>
+
+        <main id="main-content" class="flex-grow">
+            <!-- New Header Section -->
+            <section  class="relative h-[60vh] lg:h-[70vh] flex items-center justify-center text-center p-4">
+                <div class="absolute inset-0 bg-cover bg-center bg-fixed" style="background-image: url('sdvn2.jpg');"></div>
+                <div class="absolute inset-0 bg-brand-primary/70"></div>
+                <div  class="relative bg-white/10 backdrop-blur-md p-8 md:p-12 rounded-2xl shadow-2xl border border-white/20 fade-in-up is-visible">
+                    <h1 class="text-4xl lg:text-6xl font-extrabold text-white" style="text-shadow: 2px 2px 8px rgba(0,0,0,0.5)">Welcome To <br> Savitri Devi Vidhya Niketan</h1>
+                </div>
+            </section>
+            
+            <div class="bg-gray-100 py-16 md:py-24 px-6 md:px-12 space-y-20">
+                <!-- Welcome & Affiliation -->
+                <section class="max-w-6xl mx-auto grid md:grid-cols-5 gap-12 items-center fade-in-up">
+                    <div class="md:col-span-3">
+                        <p class="text-gray-700 text-lg mb-8">Welcome to SDVN Sr. Sec. School, a prestigious institution under the aegis of <span class="font-bold">Modish Group of Institutions</span>. Nestled in the heart of Punhana city, we take immense pride in being the <span class="font-bold text-brand-primary">premier educational hub of District Mewat</span>, dedicated to delivering quality education to our students.</p>
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <h3 class="text-2xl font-bold text-brand-primary mb-3"><i class="fas fa-award mr-2 text-brand-secondary"></i> Our Affiliation</h3>
+                            <p class="text-gray-600">We are proudly affiliated with <span class="font-semibold">CBSE, New Delhi</span> with Affiliation Number: <span class="font-bold">530660</span> and School Code: <span class="font-bold">20266</span>. Our curriculum is designed to foster intellectual growth, creativity, and a spirit of inquiry among students.</p>
+                        </div>
+                    </div>
+                    <div class="md:col-span-2 text-center">
+                        <img src="sdvn3.jpg" class="rounded-xl shadow-2xl mx-auto" alt="School Campus Snippet">
+                    </div>
+                </section>
+                
+                <!-- Infrastructure -->
+                <section class="max-w-6xl mx-auto fade-in-up">
+                    <h2 class="text-4xl font-bold text-brand-primary mb-12 text-center">Infrastructure Excellence</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="stagger-card bg-white p-8 rounded-xl shadow-xl text-center transform hover:-translate-y-2 transition-all duration-300" style="transition-delay: 100ms;"><i class="fas fa-book-open text-5xl text-brand-secondary mb-4"></i><h4 class="font-bold text-xl text-brand-dark">Well-Equipped Library</h4></div>
+                        <div class="stagger-card bg-white p-8 rounded-xl shadow-xl text-center transform hover:-translate-y-2 transition-all duration-300" style="transition-delay: 200ms;"><i class="fas fa-flask text-5xl text-brand-secondary mb-4"></i><h4 class="font-bold text-xl text-brand-dark">Advanced Science Labs</h4></div>
+                        <div class="stagger-card bg-white p-8 rounded-xl shadow-xl text-center transform hover:-translate-y-2 transition-all duration-300" style="transition-delay: 300ms;"><i class="fas fa-desktop text-5xl text-brand-secondary mb-4"></i><h4 class="font-bold text-xl text-brand-dark">Functional Computer Labs</h4></div>
+                        <div class="stagger-card bg-white p-8 rounded-xl shadow-xl text-center transform hover:-translate-y-2 transition-all duration-300" style="transition-delay: 400ms;"><i class="fas fa-futbol text-5xl text-brand-secondary mb-4"></i><h4 class="font-bold text-xl text-brand-dark">Spacious Playground</h4></div>
+                    </div>
+                </section>
+
+                 <!-- Co-Curricular & Our Team -->
+                <section class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-start fade-in-up">
+                    <div class="bg-white p-8 rounded-xl shadow-xl h-full">
+                         <h3 class="text-3xl font-bold text-brand-primary mb-6"><i class="fas fa-star mr-3 text-brand-secondary"></i> Co-Curricular Activities</h3>
+                         <ul class="space-y-4 text-gray-700 text-lg">
+                             <li class="flex items-center"><i class="fas fa-check-circle mr-3 text-green-500"></i><span>Yoga for Mindfulness</span></li>
+                             <li class="flex items-center"><i class="fas fa-check-circle mr-3 text-green-500"></i><span>Taekwondo for Self-Defense</span></li>
+                             <li class="flex items-center"><i class="fas fa-check-circle mr-3 text-green-500"></i><span>Scouts & Guides for Leadership</span></li>
+                         </ul>
+                    </div>
+                     <div class="bg-white p-8 rounded-xl shadow-xl h-full">
+                         <h3 class="text-3xl font-bold text-brand-primary mb-6"><i class="fas fa-users mr-3 text-brand-secondary"></i> Our Team</h3>
+                         <p class="text-gray-700 text-lg">With <span class="font-bold">90% of our staff hailing from Palwal and Faridabad</span>, we are proud to have a team of passionate educators dedicated to nurturing and inspiring students.</p>
+                    </div>
+                </section>
+                
+                <!-- Why Choose SDVN? (ADDED BACK) -->
+                <section class="max-w-4xl mx-auto text-center fade-in-up">
+                    <h2 class="text-4xl font-bold text-brand-primary mb-4">Why Choose SDVN?</h2>
+                    <p class="text-lg text-gray-700 mb-6">SDVN Sr. Sec. School is more than just an institution – it’s a community committed to excellence in academics and beyond. Our aim is to create future leaders who are not only academically proficient but also socially responsible.</p>
+                    <p class="text-xl font-semibold text-brand-primary italic">"Join us in shaping brighter futures. Welcome to SDVN Sr. Sec. School – Where Education Meets Excellence."</p>
+                </section>
+            </div>
+        </main>
+        
+                 <!-- ======================= -->
+            <!-- === Impressive Footer === -->
+            <!-- ======================= -->
+            <footer class="bg-brand-dark text-gray-300">
+                <div class="container mx-auto py-12 px-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                        <!-- Column 1: About -->
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <img src="logo.jpg" alt="School Logo"
+                                    class="h-12 w-12 rounded-full border-2 border-brand-secondary">
+                                <h3 class="text-xl font-bold text-white">S.D.V.N. School</h3>
+                            </div>
+                            <p class="text-sm">A prestigious institution dedicated to delivering quality education and
+                                shaping the future leaders of tomorrow.</p>
+                        </div>
+
+                        <!-- Column 2: Quick Links -->
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-4">Quick Links</h3>
+                            <ul class="space-y-2 text-sm">
+                                <li><a href="aboutus.html"
+                                        class="nav-link hover:text-brand-secondary transition-colors">About Us</a></li>
+                                <li><a href="faculty.html"
+                                        class="nav-link hover:text-brand-secondary transition-colors">Our Faculty</a>
+                                </li>
+                                <li><a href="admission.html"
+                                        class="nav-link hover:text-brand-secondary transition-colors">Admissions</a>
+                                </li>
+                                <li><a href="gallery.html"
+                                        class="nav-link hover:text-brand-secondary transition-colors">Gallery</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 3: Contact Us -->
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-4">Contact Us</h3>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex items-start">
+                                    <i class="fas fa-map-marker-alt w-5 mt-1 text-brand-secondary"></i>
+                                    <span>Hodal – Punhana Road, Punhana, Haryana</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-phone-alt w-5 mt-1 text-brand-secondary"></i>
+                                    <a href="tel:+919991545505" class="hover:text-brand-secondary">+91 9991545505</a>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-envelope w-5 mt-1 text-brand-secondary"></i>
+                                    <a href="mailto:sdvnpunhana@gmail.com"
+                                        class="hover:text-brand-secondary">sdvnpunhana@gmail.com</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 4: Social Connect -->
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-4">Connect With Us</h3>
+                            <p class="text-sm mb-4">Follow us on social media to stay updated with the latest news and
+                                events.</p>
+                            <div class="flex space-x-4">
+                                <a href="https://www.facebook.com/profile.php?id=100057250908116&mibextid=LQQJ4d&mibextid=LQQJ4d"
+                                    class="h-10 w-10 bg-gray-700 text-white rounded-full flex items-center justify-center hover:bg-brand-secondary hover:text-brand-dark transition-all transform hover:scale-110">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://www.instagram.com/sdvnschoolpunhana?igsh=NTRkNjhpM25xYTE4"
+                                    class="h-10 w-10 bg-gray-700 text-white rounded-full flex items-center justify-center hover:bg-brand-secondary hover:text-brand-dark transition-all transform hover:scale-110">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://youtube.com/@sdvnschoolpunhana?si=qhT8U7fXNggDjLy9"
+                                    class="h-10 w-10 bg-gray-700 text-white rounded-full flex items-center justify-center hover:bg-brand-secondary hover:text-brand-dark transition-all transform hover:scale-110">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Bottom Bar -->
+                <div class="bg-black/20 py-4 px-6">
+                    <div class="container mx-auto text-center text-sm text-gray-400">
+                        &copy; 2025 S.D.V.N. School. All Rights Reserved.
+                    </div>
+                </div>
+            </footer>
+    </div>
+
+    <script src="app.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile sidebar toggle and accordion logic
+            // ... (same as previous pages)
+             const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            const openSidebarButton = document.getElementById('open-sidebar');
+
+            // Function to open the sidebar
+            const openSidebar = () => {
+                sidebar.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+            };
+
+            // Function to close the sidebar
+            const closeSidebar = () => {
+                sidebar.classList.add('-translate-x-full');
+                overlay.classList.add('hidden');
+            };
+
+            // Event listener for the open button
+            openSidebarButton.addEventListener('click', openSidebar);
+
+            // Event listener for the overlay to close the sidebar
+            overlay.addEventListener('click', closeSidebar);
+
+            // Close sidebar when a link is clicked (for single-page navigation)
+            document.querySelectorAll('#sidebar a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth < 1024) { // Only on mobile
+                        closeSidebar();
+                    }
+                });
+            });
+
+            // Accordion functionality
+            const accordionToggles = document.querySelectorAll('.accordion-toggle');
+            accordionToggles.forEach(button => {
+                button.addEventListener('click', () => {
+                    const content = button.nextElementSibling;
+                    const icon = button.querySelector('.fa-chevron-down');
+
+                    content.classList.toggle('hidden');
+                    icon.classList.toggle('rotate-180');
+                });
+            });
+              // Bank Details Modal Logic
+            const bankModal = document.getElementById('bank-modal');
+            const openBankModalBtn = document.getElementById('bank-details-btn');
+            const closeBankModalBtn = document.getElementById('close-bank-modal');
+
+            const openBankModal = (e) => {
+                e.preventDefault();
+                bankModal.classList.remove('hidden');
+            };
+
+            const closeBankModal = () => {
+                bankModal.classList.add('hidden');
+            };
+
+            openBankModalBtn.addEventListener('click', openBankModal);
+            closeBankModalBtn.addEventListener('click', closeBankModal);
+            bankModal.addEventListener('click', (e) => {
+                if (e.target === bankModal) {
+                    closeBankModal();
+                }
+            });
+            // Intersection Observer for animations
+            const observerOptions = { root: null, threshold: 0.1 };
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            document.querySelectorAll('.fade-in-up').forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
+

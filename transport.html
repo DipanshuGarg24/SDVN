@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Routes | S.D.V.N. School</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            primary: '#1e3a8a', secondary: '#f59e0b',
+                            dark: '#111827', light: '#f9fafb',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .sidebar-scroll::-webkit-scrollbar { width: 5px; }
+        .sidebar-scroll::-webkit-scrollbar-track { background: #1e3a8a; }
+        .sidebar-scroll::-webkit-scrollbar-thumb { background: #f59e0b; border-radius: 20px; }
+        
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-up.is-visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+   <aside id="sidebar"
+        class="bg-brand-primary text-white h-screen fixed top-0 left-0 w-80 lg:w-80 transform -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out z-50 overflow-y-auto sidebar-scroll">
+        <!-- Updated Sidebar Navigation -->
+        <div class="p-6 text-center border-b border-blue-700">
+            <!-- School Logo and Name -->
+            <img src="logo.jpg" alt="School Logo" class="h-40 w-40 rounded-full mx-auto mb-4 border-4 border-blue-500">
+            <h1 class="text-xl font-bold tracking-wider">S.D.V.N. SCHOOL</h1>
+            <p class="text-xs text-blue-300 mt-1">Affiliated to CBSE (No. 530660)</p>
+        </div>
+
+        <nav class="py-6 px-4">
+            <!-- Accordion Navigation Menu with All Items -->
+            <ul class="space-y-2">
+                <li><a href="index.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-home w-6"></i><span>HOME</span></a></li>
+
+                <!-- Accordion Item: About -->
+                <li class="accordion-item">
+                    <button
+                        class="accordion-toggle flex items-center justify-between w-full p-3 rounded-lg hover:bg-blue-700 transition-colors">
+                        <div class="flex items-center"><i class="fas fa-info-circle w-6"></i><span>About</span></div>
+                        <i class="fas fa-chevron-down transform transition-transform"></i>
+                    </button>
+                    <ul class="accordion-content hidden pl-8 pt-2 space-y-2 text-sm">
+                        <li><a href="aboutus.html" class="block py-1 text-blue-200 hover:text-white">About SDVN</a></li>
+                        <li><a href="about_affilation.html" class="block py-1 text-blue-200 hover:text-white">About Affiliation</a>
+                        </li>
+
+                        <li><a href="aboutsociety.html" class="block py-1 text-blue-200 hover:text-white">About
+                                Society</a></li>
+                        <li><a href="about_chairman.html" class="block py-1 text-blue-200 hover:text-white">Chairman’s
+                                Desk</a></li>
+                        <li><a href="about_principal.html" class="block py-1 text-blue-200 hover:text-white">Principal’s
+                                Desk</a></li>
+                        <li><a href="mission.html" class="block py-1 text-blue-200 hover:text-white">Our Mission</a>
+                        </li>
+                        <li><a href="carrer.html" class="block py-1 text-blue-200 hover:text-white">Carrer</a></li>
+
+                    </ul>
+                </li>
+
+                <!-- Accordion Item: Admission -->
+                <li class="accordion-item">
+                    <button
+                        class="accordion-toggle flex items-center justify-between w-full p-3 rounded-lg hover:bg-blue-700 transition-colors">
+                        <div class="flex items-center"><i class="fas fa-user-plus w-6"></i><span>Admission</span></div>
+                        <i class="fas fa-chevron-down transform transition-transform"></i>
+                    </button>
+                    <ul class="accordion-content hidden pl-8 pt-2 space-y-2 text-sm">
+                        <li><a href="admission.html" class="block py-1 text-blue-200 hover:text-white">Admission Process</a></li>
+                        <li><a href="fees.html" class="block py-1 text-blue-200 hover:text-white">Fee Structure</a></li>
+                        <li><a href="transport.html" class="block py-1 text-blue-200 hover:text-white">Transport Routes</a></li>
+                    </ul>
+                </li>
+
+                <!-- Accordion Item: Mandatory Disclosure -->
+                <li><a href="mandatory.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-chalkboard-teacher w-6"></i><span>Mandatory Disclosure</span></a></li>
+
+                <li><a href="faculty.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-chalkboard-teacher w-6"></i><span>Faculty</span></a></li>
+                <li><a href="infrastructure.html"
+                        class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-building w-6"></i><span>Infrastructure</span></a></li>
+                <li><a href="latest.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-bullhorn w-6"></i><span>Latest Updates</span></a></li>
+
+
+                <li><a href="result.html"
+                        class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-id-card w-6"></i><span>Results</span></a></li>
+                <li><a href="slc.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-id-card w-6"></i><span>SLC 2023-24</span></a></li>
+                <li><a href="gallery.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-images w-6"></i><span>Gallery</span></a></li>
+
+                <!-- Accordion Item: Downloads -->
+                <li class="accordion-item">
+                    <button
+                        class="accordion-toggle flex items-center justify-between w-full p-3 rounded-lg hover:bg-blue-700 transition-colors">
+                        <div class="flex items-center"><i class="fas fa-download w-6"></i><span>Downloads</span></div>
+                        <i class="fas fa-chevron-down transform transition-transform"></i>
+                    </button>
+                    <ul class="accordion-content hidden pl-8 pt-2 space-y-2 text-sm">
+                        <li><a href="homework.html" class="block py-1 text-blue-200 hover:text-white">Homework</a></li>
+                        <li><a href="#" class="block py-1 text-blue-200 hover:text-white">Syllabus</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="contact.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-phone-alt w-6"></i><span>Contact</span></a></li>
+                <li><a href="current_event.html" class="flex items-center p-3 rounded-lg hover:bg-blue-700 transition-colors"><i
+                            class="fas fa-star w-6"></i><span>Current Event</span></a></li>
+            </ul>
+        </nav>
+
+        <!-- Call to Action Buttons -->
+        <div class="p-6 border-t border-blue-700 space-y-3">
+            <h3 class="text-sm font-semibold text-blue-300 uppercase">Quick Actions</h3>
+            <a href="#" id="bank-details-btn"
+                class="block text-center w-full bg-green-200 text-gray-800 font-bold py-2.5 px-4 rounded-lg hover:bg-white transition-all transform hover:scale-105">
+                Bank Details</a>
+            <a href="registration.html"
+                class="block text-center w-full bg-brand-secondary text-brand-dark font-bold py-2.5 px-4 rounded-lg hover:bg-amber-300 transition-all transform hover:scale-105">Online
+                Admission 24-25</a>
+            <a href="fees.html"
+                class="block text-center w-full bg-blue-500 text-white font-bold py-2.5 px-4 rounded-lg hover:bg-blue-400 transition-all transform hover:scale-105">Fee
+                Structure</a>
+        </div>
+    </aside>
+
+    <!-- Bank Details Modal -->
+    <div id="bank-modal" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center p-4 z-[60] hidden">
+        <div class="bg-white rounded-lg w-full max-w-2xl flex flex-col shadow-2xl relative">
+            <header class="flex items-center justify-between p-4 border-b">
+                <h3 class="text-lg font-bold text-brand-primary flex items-center"><i class="fas fa-university mr-3 text-brand-secondary"></i>Bank Details for Fee Submission</h3>
+                <button id="close-bank-modal" class="text-2xl text-gray-500 hover:text-red-500">&times;</button>
+            </header>
+            <div class="p-6 space-y-6">
+                 <!-- Bank 1 -->
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h4 class="font-bold text-lg mb-2 text-brand-primary">Canara Bank, Punhana</h4>
+                    <p><span class="font-semibold text-gray-600">Account Name:</span> Savitari Devi Vidya Niketan</p>
+                    <p><span class="font-semibold text-gray-600">Account No:</span> 82252070001840</p>
+                    <p><span class="font-semibold text-gray-600">IFSC Code:</span> CNRB0018225</p>
+                </div>
+                <!-- Bank 2 -->
+                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <h4 class="font-bold text-lg mb-2 text-brand-primary">Union Bank of India, Palwal</h4>
+                    <p><span class="font-semibold text-gray-600">Account Name:</span> Savitari Devi Vidya Niketan</p>
+                    <p><span class="font-semibold text-gray-600">Account No:</span> 615901010050130</p>
+                    <p><span class="font-semibold text-gray-600">IFSC Code:</span> UBIN0561509</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden lg:hidden"></div>
+
+    <div class="lg:ml-80 transition-all duration-300 ease-in-out flex flex-col min-h-screen">
+        <header class="lg:hidden bg-white shadow-md p-4 flex justify-between items-center sticky top-0 z-30">
+            <h2 class="font-bold text-brand-primary">S.D.V.N. SCHOOL</h2>
+            <button id="open-sidebar" class="text-brand-primary text-2xl"><i class="fas fa-bars"></i></button>
+        </header>
+
+        <main id="main-content" class="flex-grow">
+            <section class="bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1570123516246-a54157827009?q=80&w=2070&auto=format&fit=crop');">
+                <div class="bg-brand-primary bg-opacity-70 text-white p-12 lg:p-20 text-center">
+                    <h1 class="text-4xl lg:text-5xl font-extrabold">Transport Routes & Safety</h1>
+                    <p class="mt-4 text-lg text-white/90">Bus Conveyance List for Session 2024-25</p>
+                </div>
+            </section>
+            
+            <div class="py-16 md:py-24 px-6 md:px-12 space-y-20">
+                <!-- Routes Table Section -->
+                <section class="max-w-7xl mx-auto fade-in-up">
+                     <h2 class="text-3xl font-bold text-brand-primary mb-8 text-center">Bus Conveyance List</h2>
+                     <div class="bg-white rounded-xl shadow-2xl p-6">
+                        <div id="routes-container" class="grid md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-4 text-sm">
+                            <!-- Routes will be added dynamically -->
+                        </div>
+                    </div>
+                </section>
+
+                 <!-- Safety Guidelines -->
+                <section class="max-w-7xl mx-auto fade-in-up">
+                    <h2 class="text-3xl font-bold text-brand-primary mb-8 text-center">Transport Route and Safety Guidelines</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <div class="bg-white p-6 rounded-xl shadow-lg"><h3 class="font-bold text-brand-primary mb-2 flex items-center"><i class="fas fa-id-card-alt w-6 text-brand-secondary"></i>Identity Cards</h3><p class="text-sm text-gray-600">Students must wear their ID cards at all times. No student will be allowed to board the bus without a valid ID card.</p></div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg"><h3 class="font-bold text-brand-primary mb-2 flex items-center"><i class="fas fa-map-marked-alt w-6 text-brand-secondary"></i>Designated Stops</h3><p class="text-sm text-gray-600">Buses will only stop at the designated stops. No changes to the route or stops will be entertained during the journey.</p></div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg"><h3 class="font-bold text-brand-primary mb-2 flex items-center"><i class="fas fa-satellite-dish w-6 text-brand-secondary"></i>GPS Tracking</h3><p class="text-sm text-gray-600">All buses are equipped with GPS. Parents will be provided access to track the bus and receive notifications.</p></div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg"><h3 class="font-bold text-brand-primary mb-2 flex items-center"><i class="fas fa-hands-helping w-6 text-brand-secondary"></i>Emergency Preparedness</h3><p class="text-sm text-gray-600">In case of a breakdown, the school will arrange for an alternative vehicle. Parents are requested to cooperate.</p></div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg"><h3 class="font-bold text-brand-primary mb-2 flex items-center"><i class="fas fa-tachometer-alt w-6 text-brand-secondary"></i>Speed Adherence</h3><p class="text-sm text-gray-600">Buses are monitored to ensure they adhere to speed limits and all other traffic rules for student safety.</p></div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg"><h3 class="font-bold text-brand-primary mb-2 flex items-center"><i class="fas fa-user-shield w-6 text-brand-secondary"></i>Zero Tolerance Policy</h3><p class="text-sm text-gray-600">We have a zero-tolerance policy for bullying. Any such incidents on the bus will lead to strict disciplinary action.</p></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+               <!-- ======================= -->
+            <!-- === Impressive Footer === -->
+            <!-- ======================= -->
+            <footer class="bg-brand-dark text-gray-300">
+                <div class="container mx-auto py-12 px-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                        <!-- Column 1: About -->
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <img src="logo.jpg" alt="School Logo"
+                                    class="h-12 w-12 rounded-full border-2 border-brand-secondary">
+                                <h3 class="text-xl font-bold text-white">S.D.V.N. School</h3>
+                            </div>
+                            <p class="text-sm">A prestigious institution dedicated to delivering quality education and
+                                shaping the future leaders of tomorrow.</p>
+                        </div>
+
+                        <!-- Column 2: Quick Links -->
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-4">Quick Links</h3>
+                            <ul class="space-y-2 text-sm">
+                                <li><a href="aboutus.html"
+                                        class="nav-link hover:text-brand-secondary transition-colors">About Us</a></li>
+                                <li><a href="faculty.html"
+                                        class="nav-link hover:text-brand-secondary transition-colors">Our Faculty</a>
+                                </li>
+                                <li><a href="admission.html"
+                                        class="nav-link hover:text-brand-secondary transition-colors">Admissions</a>
+                                </li>
+                                <li><a href="gallery.html"
+                                        class="nav-link hover:text-brand-secondary transition-colors">Gallery</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 3: Contact Us -->
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-4">Contact Us</h3>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex items-start">
+                                    <i class="fas fa-map-marker-alt w-5 mt-1 text-brand-secondary"></i>
+                                    <span>Hodal – Punhana Road, Punhana, Haryana</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-phone-alt w-5 mt-1 text-brand-secondary"></i>
+                                    <a href="tel:+919991545505" class="hover:text-brand-secondary">+91 9991545505</a>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-envelope w-5 mt-1 text-brand-secondary"></i>
+                                    <a href="mailto:sdvnpunhana@gmail.com"
+                                        class="hover:text-brand-secondary">sdvnpunhana@gmail.com</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 4: Social Connect -->
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-4">Connect With Us</h3>
+                            <p class="text-sm mb-4">Follow us on social media to stay updated with the latest news and
+                                events.</p>
+                            <div class="flex space-x-4">
+                                <a href="https://www.facebook.com/profile.php?id=100057250908116&mibextid=LQQJ4d&mibextid=LQQJ4d"
+                                    class="h-10 w-10 bg-gray-700 text-white rounded-full flex items-center justify-center hover:bg-brand-secondary hover:text-brand-dark transition-all transform hover:scale-110">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://www.instagram.com/sdvnschoolpunhana?igsh=NTRkNjhpM25xYTE4"
+                                    class="h-10 w-10 bg-gray-700 text-white rounded-full flex items-center justify-center hover:bg-brand-secondary hover:text-brand-dark transition-all transform hover:scale-110">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://youtube.com/@sdvnschoolpunhana?si=qhT8U7fXNggDjLy9"
+                                    class="h-10 w-10 bg-gray-700 text-white rounded-full flex items-center justify-center hover:bg-brand-secondary hover:text-brand-dark transition-all transform hover:scale-110">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Bottom Bar -->
+                <div class="bg-black/20 py-4 px-6">
+                    <div class="container mx-auto text-center text-sm text-gray-400">
+                        &copy; 2025 S.D.V.N. School. All Rights Reserved.
+                    </div>
+                </div>
+            </footer>
+    </div>
+    
+    <!-- Bank Details Modal -->
+    <div id="bank-modal" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center p-4 z-[60] hidden">
+        <!-- ... modal content ... -->
+    </div>
+
+    <script src="app.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile sidebar toggle and accordion logic
+            // ... (same as previous pages)
+             const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            const openSidebarButton = document.getElementById('open-sidebar');
+
+            // Function to open the sidebar
+            const openSidebar = () => {
+                sidebar.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+            };
+
+            // Function to close the sidebar
+            const closeSidebar = () => {
+                sidebar.classList.add('-translate-x-full');
+                overlay.classList.add('hidden');
+            };
+
+            // Event listener for the open button
+            openSidebarButton.addEventListener('click', openSidebar);
+
+            // Event listener for the overlay to close the sidebar
+            overlay.addEventListener('click', closeSidebar);
+
+            // Close sidebar when a link is clicked (for single-page navigation)
+            document.querySelectorAll('#sidebar a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth < 1024) { // Only on mobile
+                        closeSidebar();
+                    }
+                });
+            });
+
+            // Accordion functionality
+            const accordionToggles = document.querySelectorAll('.accordion-toggle');
+            accordionToggles.forEach(button => {
+                button.addEventListener('click', () => {
+                    const content = button.nextElementSibling;
+                    const icon = button.querySelector('.fa-chevron-down');
+
+                    content.classList.toggle('hidden');
+                    icon.classList.toggle('rotate-180');
+                });
+            });
+              // Bank Details Modal Logic
+            const bankModal = document.getElementById('bank-modal');
+            const openBankModalBtn = document.getElementById('bank-details-btn');
+            const closeBankModalBtn = document.getElementById('close-bank-modal');
+
+            const openBankModal = (e) => {
+                e.preventDefault();
+                bankModal.classList.remove('hidden');
+            };
+
+            const closeBankModal = () => {
+                bankModal.classList.add('hidden');
+            };
+
+            openBankModalBtn.addEventListener('click', openBankModal);
+            closeBankModalBtn.addEventListener('click', closeBankModal);
+            bankModal.addEventListener('click', (e) => {
+                if (e.target === bankModal) {
+                    closeBankModal();
+                }
+            });
+            
+            const transportData = [
+                { dest: "Akbarpur", fee: 1050 }, { dest: "Andhaki", fee: 750 }, { dest: "Autha", fee: 850 }, { dest: "Assaisika", fee: 1450 },
+                { dest: "Badakli", fee: 1400 }, { dest: "Badarpur", fee: 1400 }, { dest: "Baded", fee: 1300 }, { dest: "Badipur", fee: 1450 },
+                { dest: "Badli", fee: 1150 }, { dest: "Balai", fee: 1250 }, { dest: "Banarashi", fee: 1225 }, { dest: "Basai", fee: 1350 },
+                { dest: "Bhadas", fee: 1500 }, { dest: "Bhuriyaki", fee: 775 }, { dest: "Bichore", fee: 950 }, { dest: "Bisru", fee: 950 },
+                { dest: "Border/Jeeraheda", fee: 1050 }, { dest: "Bukharaka", fee: 1400 }, { dest: "Chandanki", fee: 750 }, { dest: "Chokha", fee: 800 },
+                { dest: "Dhadholi", fee: 1000 }, { dest: "Dudoli", fee: 850 }, { dest: "Falendi", fee: 850 }, { dest: "Fardari", fee: 1050 },
+                { dest: "Firozpur Mev", fee: 1000 }, { dest: "Gangwani", fee: 1200 }, { dest: "Gheera", fee: 650 }, { dest: "Godhola", fee: 950 },
+                { dest: "Goheta", fee: 850 }, { dest: "Gulalta", fee: 1050 }, { dest: "Gureera", fee: 1350 }, { dest: "Hathan Gaon", fee: 1125 },
+                { dest: "Hodal", fee: 1050 }, { dest: "Imam Nagar", fee: 1325 }, { dest: "Indana", fee: 850 }, { dest: "Jalalpur", fee: 1550 },
+                { dest: "Jamalgarh", fee: 1100 }, { dest: "Jatka", fee: 1550 }, { dest: "Jehtana", fee: 1150 }, { dest: "Jherakheda", fee: 700 },
+                { dest: "Jhimrawat", fee: 1200 }, { dest: "Jurhera", fee: 1200 }, { dest: "Karhedi", fee: 1500 }, { dest: "Khaika", fee: 900 },
+                { dest: "Khanpur Ghati", fee: 1075 }, { dest: "Kithurpur", fee: 1475 }, { dest: "Kuhukban", fee: 1125 }, { dest: "Kheda", fee: 1050 },
+                { dest: "Ladlaka", fee: 1300 }, { dest: "Lafoori", fee: 900 }, { dest: "Lahabas", fee: 900 }, { dest: "Leherwadi", fee: 850 },
+                { dest: "Luhinga", fee: 1100 }, { dest: "Madiyaki Mod", fee: 800 }, { dest: "Mandikhera", fee: 1500 }, { dest: "Manota", fee: 1150 },
+                { dest: "Marora", fee: 1125 }, { dest: "Mudheta", fee: 950 }, { dest: "Malhaka", fee: 1200 }, { dest: "Nageena", fee: 1500 },
+                { dest: "Nai", fee: 900 }, { dest: "Naivana", fee: 1100 }, { dest: "Nasirpuri", fee: 875 }, { dest: "Neemka", fee: 950 },
+                { dest: "Neem Kheda", fee: 1250 }, { dest: "Nogawan", fee: 1200 }, { dest: "Pahi", fee: 1300 }, { dest: "Palwal", fee: 1350 },
+                { dest: "Papda", fee: 1000 }, { dest: "Patakpur", fee: 850 }, { dest: "Pema Khera", fee: 750 }, { dest: "Pinangwan", fee: 950 },
+                { dest: "Piproli", fee: 1100 }, { dest: "Punhana", fee: 700 }, { dest: "Rahida", fee: 950 }, { dest: "Raipur", fee: 950 },
+                { dest: "Rasulpur", fee: 1050 }, { dest: "Rawalki", fee: 850 }, { dest: "Rehpua", fee: 1100 }, { dest: "Santhwari", fee: 1550 },
+                { dest: "Saral", fee: 1600 }, { dest: "Saroli", fee: 1125 }, { dest: "Sihri", fee: 1000 }, { dest: "Sikrawa", fee: 1200 },
+                { dest: "Singar", fee: 650 }, { dest: "Singlehri", fee: 950 }, { dest: "Sugarpur", fee: 1400 }, { dest: "Sukhpuri", fee: 1250 },
+                { dest: "Sultanpur", fee: 950 }, { dest: "Sunheda", fee: 1050 }, { dest: "Ted", fee: 1050 }, { dest: "Thek", fee: 925 },
+                { dest: "Tirwara", fee: 800 }, { dest: "Tundlaka", fee: 1050 }, { dest: "Naharpur", fee: 850 }, { dest: "Jaharpuri", fee: 1050 },
+                { dest: "Gokulpur", fee: 1200 }
+            ];
+
+            const container = document.getElementById('routes-container');
+            transportData.forEach((item, index) => {
+                const routeEl = document.createElement('div');
+                routeEl.className = 'flex justify-between items-center border-b py-2';
+                routeEl.innerHTML = `
+                    <div class="flex items-center">
+                        <span class="text-gray-400 w-8">${index + 1}.</span>
+                        <span class="font-medium text-gray-700">${item.dest}</span>
+                    </div>
+                    <span class="font-bold text-brand-primary">₹${item.fee}</span>
+                `;
+                container.appendChild(routeEl);
+            });
+
+            // Intersection Observer for animations
+            const observerOptions = { root: null, threshold: 0.1 };
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            document.querySelectorAll('.fade-in-up').forEach(section => observer.observe(section));
+        });
+    </script>
+</body>
+</html>
